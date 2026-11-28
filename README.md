@@ -42,13 +42,11 @@ The data is requested using the JavaScript Fetch API and the JSON response is di
 
 ## Published Application
 
-Netlify:
-
-Add Netlify URL here
+Netlify: https://finnkino-movie-app-fg8r.netlify.app/
 
 ## GitHub Repository
 
-Add GitHub repository URL here
+GitHub Repo: https://github.com/Krishna-B-Roka/finnkino-movie-app
 
 
 ## Project Description
@@ -68,7 +66,3 @@ I think the application meets the main requirements of the assignment. If I cont
 ## AI Disclosure
 
 AI tools were used for guidance, explanations, debugging assistance, and support during the development of this project. I reviewed the code used in the application and made sure I understood how the main functionality works.
-
-## Author
-
-Krishna Roka
