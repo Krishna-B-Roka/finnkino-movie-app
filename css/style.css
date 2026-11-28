@@ -1,0 +1,228 @@
+/* =========================
+   GENERAL PAGE
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+
+/* =========================
+   HEADER
+   ========================= */
+
+header {
+    background-color: #1b1b1b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0 0 15px;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+
+/* =========================
+   SEARCH SECTION
+   ========================= */
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-section label {
+    font-weight: bold;
+}
+
+
+/* Movie title and Type dropdown */
+
+#movieInput,
+#typeSelect {
+    width: 300px;
+    height: 42px;
+    padding: 10px;
+
+    font-size: 16px;
+
+    background-color: white;
+
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+#typeSelect {
+    cursor: pointer;
+}
+
+
+/* =========================
+   SEARCH BUTTON
+   ========================= */
+
+#searchBtn {
+    height: 42px;
+    padding: 0 20px;
+
+    font-size: 16px;
+
+    background-color: #e50914;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background-color: #b20710;
+}
+
+
+/* =========================
+   MOVIE RESULTS
+   ========================= */
+
+#movies {
+    width: 100%;
+}
+
+
+/* =========================
+   MOVIE CARD
+   ========================= */
+
+.movie-card {
+    display: flex;
+    gap: 25px;
+
+    background-color: white;
+
+    padding: 25px;
+    margin: 20px auto;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   MOVIE POSTER
+   ========================= */
+
+.movie-card img {
+    width: 250px;
+    max-width: 100%;
+
+    border-radius: 8px;
+
+    object-fit: cover;
+}
+
+
+/* =========================
+   MOVIE INFORMATION
+   ========================= */
+
+.movie-info {
+    flex: 1;
+}
+
+.movie-info h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    font-size: 30px;
+
+    color: #e50914;
+}
+
+.movie-info p {
+    margin: 8px 0;
+
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.movie-info strong {
+    color: #333;
+}
+
+
+/* =========================
+   MOBILE / RESPONSIVE DESIGN
+   ========================= */
+
+@media (max-width: 650px) {
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .search-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #movieInput,
+    #typeSelect,
+    #searchBtn {
+        width: 100%;
+    }
+
+    .movie-card {
+        flex-direction: column;
+        align-items: center;
+
+        padding: 20px;
+    }
+
+    .movie-card img {
+        width: 220px;
+    }
+
+    .movie-info {
+        width: 100%;
+    }
+
+    .movie-info h2 {
+        font-size: 25px;
+        text-align: center;
+    }
+}
